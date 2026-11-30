@@ -78,7 +78,7 @@
     "workbox-window": "^7.4.0"
   },
   "dependencies": {
-    "@primer/octicons": "^19.42.0",
+    "@primer/octicons": "^19.43.0",
     "fireworks-js": "^2.10.8",
     "suncalc": "^2.1.4"
   }
