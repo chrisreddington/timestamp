@@ -61,7 +61,7 @@
     "eslint-plugin-tsdoc": "^0.5.4",
     "jsdom": "^27.4.0",
     "knip": "^6.46.1",
-    "markdownlint-cli": "^0.50.0",
+    "markdownlint-cli": "^0.50.1",
     "postcss": "^8.5.34",
     "rollup-plugin-license": "^3.7.2",
     "sass-embedded": "^1.108.2",
