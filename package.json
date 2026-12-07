@@ -46,7 +46,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@fullhuman/postcss-purgecss": "^8.0.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@stryker-mutator/core": "^10.1.1",
     "@stryker-mutator/typescript-checker": "^10.1.1",
     "@stryker-mutator/vitest-runner": "^10.1.1",
