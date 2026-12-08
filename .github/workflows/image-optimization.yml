@@ -47,7 +47,7 @@ jobs:
       # Learn more: https://github.com/calibreapp/image-actions
       - name: Compress Images
         id: optimize
-        uses: calibreapp/image-actions@9d037c06280028c110ff61c433ad4dc7d33c3c43 # v1.5.0
+        uses: calibreapp/image-actions@761ca74da1e23f79c4892b4311e153f2d93780eb # v1.6.0
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Quality settings (0-100)
