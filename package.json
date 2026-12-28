@@ -63,7 +63,7 @@
     "knip": "^6.55.0",
     "markdownlint-cli": "^0.50.1",
     "postcss": "^8.5.35",
-    "rollup-plugin-license": "^3.7.2",
+    "rollup-plugin-license": "^3.8.0",
     "sass-embedded": "^1.109.0",
     "sharp": "^0.35.6",
     "stylelint": "^17.16.0",
